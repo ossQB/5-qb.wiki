@@ -13,7 +13,7 @@
 **SeonU**  
 <a href="https://github.com/lie-42" target="_blank"><img src="https://img.shields.io/badge/KimS-000000?style=for-the-badge&logo=Ai Dungeon&logoColor=white"/></a>  
 
-**JuWan**
+**JuWan**  
 <a href="https://github.com/JJuwan" target="_blank"><img src="https://img.shields.io/badge/KimJ-A81C7D?style=for-the-badge&logo=Apache Ant&logoColor=white"/></a>
 
 **GeonJu**  
