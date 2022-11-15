@@ -1,3 +1,4 @@
+```Linux
 $ pwd 
 $ cd
 $ mkdir dname
@@ -22,3 +23,4 @@ $ echo hello
 $ echo 'Hello, Python!'
 $ echo 'Hello, Python!' > fname # 전체 수정
 $ echo 'Hello, Python!' >> fname # 추가
+```
